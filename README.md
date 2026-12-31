@@ -6,7 +6,7 @@ Pídele un video a tu agente y lo hace completo en Blender: la idea, las escenas
 
 > Hazme un video de lanzamiento de Tostadito, una tostadora que avisa por WhatsApp cuando el pan está listo. Quiero que se sienta como una producción de 50.000 dólares, con mucha atención al detalle. Y que sea chistoso.
 
-Ese fue todo el pedido. Tostadito no existe: el agente inventó la marca, el chiste y las escenas.
+Salió con ese pedido, un límite de 6 segundos y sin música. Nadie lo corrigió. Tostadito no existe: el agente inventó el diseño, el chiste y las escenas.
 
 ## Instalación
 
