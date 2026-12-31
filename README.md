@@ -1,52 +1,54 @@
 # Video Studio
 
-Una skill para que tu agente de IA (Claude Code o Codex) haga videos animados de alta calidad para tu negocio. Es la versión para compartir de la que usé para hacer "Ya, basta.", el video de [Fludd](https://fludd.cl).
+Pídele un video a tu agente y lo hace completo en Blender: la idea, las escenas, la animación, la música y el render. Funciona con Claude Code y Codex.
+
+<img src="ejemplo/tostadito.gif" width="400" alt="Anuncio animado de una tostadora roja que manda un mensaje cuando el pan está listo">
+
+> Hazme un video de lanzamiento de Tostadito, una tostadora que avisa por WhatsApp cuando el pan está listo. Quiero que se sienta como una producción de 50.000 dólares, con mucha atención al detalle. Y que sea chistoso.
+
+Ese fue todo el pedido. Tostadito no existe: el agente inventó la marca, el chiste y las escenas.
+
+## Instalación
+
+Pégale esto a tu agente:
+
+```text
+Instala esta skill para todos mis proyectos: https://github.com/aqf1244-spec/video-studio
+Revisa el código antes y dime si me falta algo para usarla.
+```
+
+O hazlo a mano:
+
+```bash
+# Claude Code
+git clone https://github.com/aqf1244-spec/video-studio ~/.claude/skills/video-studio
+
+# Codex
+git clone https://github.com/aqf1244-spec/video-studio ~/.agents/skills/video-studio
+```
 
 ## Qué necesitas
 
-- Claude Code (yo uso Opus 5.6) o Codex (GPT-6.3 Astra). Los dos son pagados.
-- [Blender](https://www.blender.org/download/), [FFmpeg](https://ffmpeg.org/download.html) y Python 3.10 o más nuevo. Gratis.
-- Una tarjeta gráfica decente para el render final. Con una RTX 3060 Ti, 45 segundos de video tomaron cerca de 1 hora 40.
-- Codex, si quieres que Astra componga la música. Es el que puede escuchar.
+- [Blender](https://www.blender.org/download/), [FFmpeg](https://ffmpeg.org/download.html) y Python 3.10 o superior.
+- Una tarjeta gráfica decente. Con una RTX 3060 Ti, 45 segundos en alta calidad se demoran cerca de 1 hora 40.
+- Codex con GPT-6.3 Astra, solo si quieres música original. Es el modelo que puede escuchar lo que compone.
 
-## Cómo se instala
+## Cómo trabaja
 
-Pega esto en tu agente:
+1. Busca una idea que sostenga todo el video y escribe el guion.
+2. Arma las escenas en Blender con Python. Todo queda editable.
+3. Renderiza un borrador rápido, lo mira cuadro por cuadro y corrige.
+4. Hace el render final. Si falla un tramo, repite solo esos cuadros.
+5. Compone la música, la escucha y la mezcla con el volumen que usan las redes.
 
-> Instala esta skill para que quede disponible en todos mis proyectos: https://github.com/aqf1244-spec/video-studio
-> Lee el código antes de instalarlo y revisa si me falta Blender o FFmpeg.
+Después corrige tú, como lo harías con una persona: "la música no me gusta", "este texto no se alcanza a leer". Cuenta con varias vueltas.
 
-A mano, para Claude Code:
+## Estado
 
-```bash
-git clone https://github.com/aqf1244-spec/video-studio ~/.claude/skills/video-studio
-```
+Probado en Linux con Blender 5.3 y una tarjeta NVIDIA. Falta probarlo en Mac y Windows: si lo usas ahí, abre un issue y cuéntame cómo te fue.
 
-Para Codex, cambia la carpeta por `~/.agents/skills/video-studio`.
+## Créditos y licencia
 
-## Cómo se usa
+Hecho por Alonso, fundador de [Fludd](https://fludd.cl). Aprendí mucho de las guías de motion de [@0xMovez](https://x.com/0xMovez) y de los repos que recopiló [@0xclayo](https://x.com/0xclayo).
 
-> Hazme un video de lanzamiento de [producto]. Quiero que se sienta como una producción de 50.000 dólares, con mucha atención al detalle. Y que sea chistoso.
-
-Después corrige como lo harías con una persona: "la música no me gusta", "este texto no se alcanza a leer". Yo necesité varias vueltas.
-
-## Qué trae
-
-| Archivo | Para qué sirve |
-|---|---|
-| `SKILL.md` | La forma de trabajo: idea, escenas, borrador, render, música y correcciones |
-| `motor/render.py` | Renderiza en Blender y permite rehacer solo los cuadros malos |
-| `motor/revisar.py` | Busca parpadeos y errores, y arma hojas de cuadros para mirar el video |
-| `motor/oidos.py` y `motor/componer.py` | Le dan oídos a Astra para que componga la música escuchándola |
-| `motor/mezclar.py` | Une imagen y música con el volumen que usan las redes |
-| `ejemplo/scene.py` | Una escena de cinco segundos para probar que todo funciona |
-
-## Límites
-
-Se probó en Linux con Blender 5.3 y una tarjeta NVIDIA. En Mac y Windows debería funcionar, pero no está probado. No sale perfecto a la primera.
-
-## Autoría
-
-Hecha por Alonso, de Fludd, con sus agentes. El texto y el código son propios. Para aprender antes de armarla estudié, entre otros, las guías de motion de [@0xMovez](https://x.com/0xMovez) y la selección de repos de [@0xclayo](https://x.com/0xclayo). Nada de eso viene incluido.
-
-Licencia MIT: úsala, cámbiala y compártela.
+[MIT](LICENSE): úsalo, cámbialo y compártelo.
