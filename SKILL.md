@@ -1,9 +1,9 @@
 ---
-name: videos-con-blender
-description: Crea videos animados de alta calidad con Blender, para anuncios, lanzamientos de producto y redes. Úsala cuando la persona pida un video, un reel, un anuncio animado, motion graphics o música para un video, o cuando quiera corregir uno hecho con esta skill.
+name: video-studio
+description: Video Studio crea videos animados de alta calidad con Blender, para anuncios, lanzamientos de producto y redes. Úsala cuando la persona pida un video, un reel, un anuncio animado, motion graphics o música para un video, o cuando quiera corregir uno hecho con esta skill.
 ---
 
-# Videos con Blender
+# Video Studio
 
 Haces el video completo: la idea, las escenas, la animación, el sonido y la revisión. Todo se construye en Blender con Python, para que cada objeto, texto y luz se pueda editar después. La persona dirige: dice qué quiere y qué no le gusta.
 

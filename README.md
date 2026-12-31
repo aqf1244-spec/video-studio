@@ -1,4 +1,4 @@
-# Videos con Blender
+# Video Studio
 
 Una skill para que tu agente de IA (Claude Code o Codex) haga videos animados de alta calidad para tu negocio. Es la versión para compartir de la que usé para hacer "Ya, basta.", el video de [Fludd](https://fludd.cl).
 
@@ -13,16 +13,16 @@ Una skill para que tu agente de IA (Claude Code o Codex) haga videos animados de
 
 Pega esto en tu agente:
 
-> Instala esta skill para que quede disponible en todos mis proyectos: https://github.com/aqf1244-spec/videos-con-blender
+> Instala esta skill para que quede disponible en todos mis proyectos: https://github.com/aqf1244-spec/video-studio
 > Lee el código antes de instalarlo y revisa si me falta Blender o FFmpeg.
 
 A mano, para Claude Code:
 
 ```bash
-git clone https://github.com/aqf1244-spec/videos-con-blender ~/.claude/skills/videos-con-blender
+git clone https://github.com/aqf1244-spec/video-studio ~/.claude/skills/video-studio
 ```
 
-Para Codex, cambia la carpeta por `~/.agents/skills/videos-con-blender`.
+Para Codex, cambia la carpeta por `~/.agents/skills/video-studio`.
 
 ## Cómo se usa
 
